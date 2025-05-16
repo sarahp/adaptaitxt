@@ -18,7 +18,6 @@ export default function Home() {
           <span className="font-serif text-2xl">AdaptAItxt</span>
         </div>
         <div className="max-w-3xl mx-auto text-center">
-        <h1 className="text-4xl font-bold mb-4">✨ AdaptAI Text</h1>
         <p className="text-xl mb-6 font-medium">
           <span className="block">Messaging that <em>meets you</em> where you are.</span>
         </p>
