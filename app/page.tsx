@@ -1,7 +1,10 @@
-import Image from "next/image";
+import { SignedIn, SignedOut } from "@clerk/nextjs";
+import Header from "./components/header";
 
 export default function Home() {
   return (
+    <>
+    <Header />
     <div className="grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20 font-[family-name:var(--font-geist-sans)] bg-purple-100 dark:bg-purple-950">
       <main className="flex flex-col gap-[32px] row-start-2 items-center">
       <div className="flex items-center gap-2">
@@ -30,6 +33,12 @@ export default function Home() {
           <li>✔️ Messages that actually help</li>
         </ul>
         <p className="text-base italic text-gray-600">Built with empathy. Powered by AI.</p>
+        <SignedIn>
+          <p>Welcome back!</p>
+        </SignedIn>
+        <SignedOut>
+          <p>Please sign in to continue.</p>
+        </SignedOut>
       </div>
       </main>
       <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
@@ -49,5 +58,6 @@ export default function Home() {
 
       </footer>
     </div>
+    </>
   );
 }
